@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="account_followup_followup_line_view_form" model="ir.ui.view">
+        <field name="name">leroy.partners.debt.collection.account.followup.followup.line.view.form</field>
+        <field name="model">account_followup.followup.line</field>
+        <field name="inherit_id" ref="account_followup.view_account_followup_followup_line_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='additional_follower_ids']" position="after">
+                <field name="is_leroy_partners"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="account_followup_followup_line_view_list" model="ir.ui.view">
+        <field name="name">leroy.partners.debt.collection.account.followup.followup.line.view.list</field>
+        <field name="model">account_followup.followup.line</field>
+        <field name="inherit_id" ref="account_followup.view_account_followup_followup_line_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='company_id']" position="after">
+                <field name="is_leroy_partners" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

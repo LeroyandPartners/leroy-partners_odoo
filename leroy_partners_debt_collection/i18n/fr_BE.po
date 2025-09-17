@@ -1,0 +1,538 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* leroy_partners_debt_collection
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-14 14:58+0000\n"
+"PO-Revision-Date: 2025-07-14 17:00+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.0.1\n"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_api_leroy_partners_mixin
+msgid ""
+"\n"
+"    API Leroy Partners Mixin. Contains all the methods used to communicate "
+"with the Leroy Partners API through\n"
+"    http requests.\n"
+"    "
+msgstr ""
+"\n"
+"    Mixin API Leroy Partners. Contient toutes les méthodes permettant de "
+"communiquer avec l'API Leroy Partners via\n"
+"    requêtes http.\n"
+"    "
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid " while sending the data of the invoice to Leroy & Partners :"
+msgstr " lors de l'envoi des données de la facture à Leroy & Partners :"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid "\"Resend to Leroy & Partners\"."
+msgstr "« Renvoyer à Leroy & Partners »."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid ""
+"After resolving the issue, you can resend the invoice data to Leroy & "
+"Partners via the button "
+msgstr ""
+"Après avoir résolu le problème, vous pouvez renvoyer les données de la "
+"facture à Leroy & Partners via le bouton "
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid "An error occurred"
+msgstr "Une erreur s'est produite"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_account_bank_statement_line
+msgid "Bank Statement Line"
+msgstr "Ligne de relevé bancaire"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_bank_account_number
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Bank account number used for Leroy & Partners transactions."
+msgstr ""
+"Numéro de compte bancaire utilisé pour les transactions Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_api_endpoint_url
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid ""
+"Base URL of the Leroy & Partners API used for debt collection communication."
+msgstr ""
+"URL de base de l'API Leroy & Partners utilisée pour la communication des "
+"recouvrements de créances."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_res_company
+msgid "Companies"
+msgstr "Sociétés"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/account_move_line.py:0
+msgid ""
+"Could not send bank statement line data to Leroy & Partners for the "
+"following reasons : %s"
+msgstr ""
+"Impossible d'envoyer les données de la ligne de relevé bancaire à Leroy & "
+"Partners pour les raisons suivantes : %s"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid ""
+"Could not send invoice data to Leroy & Partners for the following reason : "
+"%s"
+msgstr ""
+"Impossible d'envoyer les données de facturation à Leroy & Partners pour la "
+"raison suivante : %s"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid ""
+"Could not send invoice data to Leroy & Partners for the following reasons : "
+"%s"
+msgstr ""
+"Impossible d'envoyer les données de facturation à Leroy & Partners pour les "
+"raisons suivantes : %s"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_bank_statement_line__date_sent_to_leroy_partners
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_move__date_sent_to_leroy_partners
+msgid "Date Sent to Leroy & Partners"
+msgstr "Date d'envoi à Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_partner__date_of_birth
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_users__date_of_birth
+msgid "Date of Birth"
+msgstr "Date de naissance"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_default_error_lang_id
+msgid "Default Language for Leroy & Partners Error Messages"
+msgstr "Langue par défaut des messages d'erreur de Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/account_move_line.py:0
+msgid "Error sending bank statement line infos to Leroy & Partners : %s"
+msgstr ""
+"Erreur lors de l'envoi des informations de la ligne de relevé bancaire à "
+"Leroy & Partners : %s"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_company__leroy_excluded_partner_ids
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_excluded_partner_ids
+msgid "Excluded Partners"
+msgstr "Partenaires exclus"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_config_settings.py:0
+msgid "Failure !"
+msgstr "Échec !"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_account_followup_followup_line
+msgid "Follow-up Criteria"
+msgstr "Critère de relance"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_company__leroy_followup_line_id
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_followup_line_id
+msgid "Follow-up Level"
+msgstr "Niveau de relance"
+
+#. module: leroy_partners_debt_collection
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.account_move_view_search
+msgid "In Error Leroy & Partners"
+msgstr "Envoi en erreur à Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.account_move_view_search
+msgid "In Success Leroy & Partners"
+msgstr "Envoi avec succès à Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_bank_statement_line__has_leroy_api_error
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_move__has_leroy_api_error
+msgid ""
+"Indicates that the invoice data failed to be transmitted to the Leroy & "
+"Partners API."
+msgstr ""
+"Indique que les données de la facture n'ont pas pu être transmises à l'API "
+"Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_bank_statement_line__is_sent_to_leroy_partners
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_move__is_sent_to_leroy_partners
+msgid ""
+"Indicates whether the invoice information or statement line information has "
+"been successfully sent to Leroy & Partners for debt collection."
+msgstr ""
+"Indique si les informations de la facture ont été envoyées à Leroy & "
+"Partners pour recouvrement de créances."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_followup_followup_line__is_leroy_partners
+msgid ""
+"Indicates whether this follow-up line is specifically for Leroy & Partners "
+"debt collection."
+msgstr ""
+"Indique si ce niveau de relance est spécifiquement destiné au recouvrement "
+"de créances de Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_followup_followup_line__is_leroy_partners
+msgid "Is Leroy & Partners"
+msgstr "Est un niveau de relance \"Leroy & Partners\""
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_account_move
+msgid "Journal Entry"
+msgstr "Pièce comptable"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model,name:leroy_partners_debt_collection.model_account_move_line
+msgid "Journal Item"
+msgstr "Écriture comptable"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_default_error_lang_id
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid ""
+"Language into which error messages returned by Leroy & Partners will be "
+"translated, by default. This is especially useful for error messages that "
+"can not be translated into the user's language (e.g. when a scheduled task "
+"is triggered)."
+msgstr ""
+"Langue dans laquelle les messages d'erreur renvoyés par Leroy & Partners "
+"seront traduits par défaut. Particulièrement utile pour les messages "
+"d'erreur qui ne peuvent pas être traduits dans la langue de l'utilisateur "
+"(par exemple, lors du déclenchement d'une tâche planifiée)."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_move_line__last_followup_line_write_date
+msgid "Last Follow-up Line Write Date"
+msgstr "Dernière date de modification du niveau de relance"
+
+#. module: leroy_partners_debt_collection
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.account_move_view_form
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Leroy & Partners"
+msgstr ""
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_api_endpoint_url
+msgid "Leroy & Partners API Endpoint URL"
+msgstr "URL du point de terminaison de l'API Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_api_password
+msgid "Leroy & Partners API Password"
+msgstr "Mot de passe de l'API Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_api_username
+msgid "Leroy & Partners API Username"
+msgstr "Nom d'utilisateur de l'API Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_company__leroy_b2b_identifier
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_b2b_identifier
+msgid "Leroy & Partners B2B Identifier"
+msgstr "Identifiant B2B Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_company__leroy_b2c_identifier
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_b2c_identifier
+msgid "Leroy & Partners B2C Identifier"
+msgstr "Identifiant B2C Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_config_settings__leroy_bank_account_number
+msgid "Leroy & Partners Bank Account Number"
+msgstr "Numéro de compte bancaire de Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_partner_view_form
+msgid "Leroy & Partners Information"
+msgstr "Informations Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.actions.server,name:leroy_partners_debt_collection.send_payments_to_leroy_partners_cron_ir_actions_server
+msgid "Leroy & Partners: Send Payments"
+msgstr "Leroy & Partners : envoi de paiements"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_bank_statement_line__has_leroy_api_error
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_move__has_leroy_api_error
+msgid "Leroy API Error Detected"
+msgstr "Erreur d'API Leroy détectée"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/api_leroy_partners_mixin.py:0
+msgid ""
+"Leroy Partners API endpoint url or credentials are not configured properly."
+msgstr ""
+"L'URL du point de terminaison de l'API Leroy Partners ou les informations "
+"d'identification ne sont pas configurées correctement."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_partner__national_register_number
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_res_users__national_register_number
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_partner_view_form
+msgid "National Register Number"
+msgstr "Numéro de registre national"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_bank_statement_line__count_retry_send_to_leroy_partners
+msgid "Number of Retry to Send to Leroy & Partners"
+msgstr "Nombre de tentatives d'envoi à Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_company__leroy_excluded_partner_ids
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_excluded_partner_ids
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Partners to exclude from Leroy & Partners debt collection processes."
+msgstr ""
+"Partenaires à exclure des processus de recouvrement de créances de Leroy & "
+"Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_api_password
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Password used to authenticate with the Leroy & Partners API."
+msgstr ""
+"Mot de passe utilisé pour s'authentifier auprès de l'API Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid "Please contact your system administrator for more details."
+msgstr "Veuillez contacter votre administrateur système pour plus de détails."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_config_settings.py:0
+msgid ""
+"Please set the Leroy & Partners %s Identifier in order to test its validity."
+msgstr ""
+"Veuillez définir l'identifiant %s Leroy & Partners afin de tester sa "
+"validité."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.actions.server,name:leroy_partners_debt_collection.action_resend_to_leroy_partners
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.account_move_view_form
+msgid "Resend to Leroy & Partners"
+msgstr "Renvoyer à Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.actions.server,name:leroy_partners_debt_collection.send_bank_statement_infos_to_leroy_partners_cron_ir_actions_server
+msgid "Send Bank Statement Infos for Invoices Sent to Leroy & Partners"
+msgstr ""
+"Envoyer les informations de relevé bancaire pour les factures envoyées à "
+"Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_bank_statement_line__is_sent_to_leroy_partners
+#: model:ir.model.fields,field_description:leroy_partners_debt_collection.field_account_move__is_sent_to_leroy_partners
+msgid "Sent to Leroy & Partners"
+msgstr "Envoyé à Leroy & Partners"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/account_move.py:0
+msgid ""
+"Some invoices do not meet the required criteria to be resent to Leroy & "
+"Partners:\n"
+"\n"
+"%s\n"
+msgstr ""
+"Certaines factures ne répondent pas aux critères requis pour être renvoyées "
+"à Leroy & Partners :\n"
+"\n"
+"%s\n"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_config_settings.py:0
+msgid "Success !"
+msgstr "Succès !"
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_bank_statement_line__count_retry_send_to_leroy_partners
+msgid ""
+"Technical field used to store the number of attempts made to send the bank "
+"statement infos to Leroy & Partners. The goal is to stop trying to send it "
+"after a certain number of tries."
+msgstr ""
+"Champ technique utilisé pour enregistrer le nombre de tentatives d'envoi "
+"des informations du relevé bancaire à Leroy & Partners. L'objectif est "
+"d'arrêter l'envoi après un certain nombre de tentatives."
+
+#. module: leroy_partners_debt_collection
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Test B2B Identifier"
+msgstr "Tester l'identifiant B2B"
+
+#. module: leroy_partners_debt_collection
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Test B2C Identifier"
+msgstr "Tester l'identifiant B2C"
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_config_settings.py:0
+msgid "The %s Identifier is not valid."
+msgstr "L'identifiant %s n'est pas valide."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_config_settings.py:0
+msgid "The %s Identifier is valid."
+msgstr "L'identifiant %s est valide."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/account_move_line.py:0
+msgid ""
+"The bank statement line data have been successfully sent to Leroy & "
+"Partners."
+msgstr ""
+"Les données de la ligne de relevé bancaire ont été envoyées avec succès à "
+"Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_bank_statement_line__date_sent_to_leroy_partners
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_move__date_sent_to_leroy_partners
+msgid ""
+"The date when the invoice information was sent to Leroy & Partners for debt "
+"collection."
+msgstr ""
+"La date à laquelle les informations de la facture ont été envoyées à Leroy "
+"& Partners pour le recouvrement de créances."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_company__leroy_followup_line_id
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_followup_line_id
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid ""
+"The follow-up level that triggers the sending of debt collection data to "
+"Leroy & Partners. By default, this is set to the 'Leroy & Partners' follow-"
+"up level (which must have the field 'Is Leroy & Partners' checked)."
+msgstr ""
+"Le niveau de relance qui déclenche l’envoi des données de recouvrement à "
+"Leroy & Partners. Par défaut, il est défini sur le niveau de relance « "
+"Leroy & Partners » (sur lequel le champ « Est un niveau de relance Leroy & "
+"Partners » doit être coché)."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid "The invoice data have been successfully sent to Leroy & Partners."
+msgstr ""
+"Les données de la facture ont été envoyées avec succès à Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_account_move_line__last_followup_line_write_date
+msgid ""
+"The last date when the follow-up line of the move line was written. It is a "
+"technical field used in the Leroy & Partners debt collection process to "
+"keep track of the last reminder sent to the debtors."
+msgstr ""
+"La dernière date de modification du niveau de relance de la ligne "
+"d'écriture comptable. Ce champ technique est utilisé dans le processus de "
+"recouvrement de créances de Leroy & Partners pour suivre la dernière "
+"relance envoyée aux débiteurs."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/account_move.py:0
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid ""
+"This partner is excluded from the debt collection processes, so nothing was "
+"sent to Leroy & Partners."
+msgstr ""
+"Ce partenaire est exclu des processus de recouvrement de créances, donc "
+"aucune information de facture n'a été envoyée à Leroy & Partners."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_company__leroy_b2b_identifier
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_b2b_identifier
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Unique identifier used by Leroy & Partners to track B2B debtors."
+msgstr ""
+"Identifiant unique utilisé par Leroy & Partners pour suivre les débiteurs "
+"B2B."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_company__leroy_b2c_identifier
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_b2c_identifier
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Unique identifier used by Leroy & Partners to track B2C debtors."
+msgstr ""
+"Identifiant unique utilisé par Leroy & Partners pour suivre les débiteurs "
+"B2C."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid "Unknown error."
+msgstr "Erreur inconnue."
+
+#. module: leroy_partners_debt_collection
+#: model:ir.model.fields,help:leroy_partners_debt_collection.field_res_config_settings__leroy_api_username
+#: model_terms:ir.ui.view,arch_db:leroy_partners_debt_collection.res_config_settings_view_form
+msgid "Username used to authenticate with the Leroy & Partners API."
+msgstr ""
+"Nom d'utilisateur utilisé pour s'authentifier auprès de l'API Leroy & "
+"Partners."
+
+#. module: leroy_partners_debt_collection
+#. odoo-python
+#: code:addons/leroy_partners_debt_collection/models/account_move_line.py:0
+#: code:addons/leroy_partners_debt_collection/models/res_partner.py:0
+msgid ""
+"You did not fill in the configuration setting 'Leroy & Partners B2B "
+"Identifier' if the debtor is a company or the configuration setting 'Leroy "
+"& Partners B2C Identifier' if the debtor is an individual. These "
+"informations should have been provided to you by Leroy & Partners."
+msgstr ""
+"Vous n'avez pas renseigné le paramètre de configuration « Identifiant B2B "
+"Leroy & Partners » si le débiteur est une entreprise ou le paramètre de "
+"configuration « Identifiant B2C Leroy & Partners » si le débiteur est un "
+"particulier. Ces informations auraient dû vous être fournies par Leroy & "
+"Partners."

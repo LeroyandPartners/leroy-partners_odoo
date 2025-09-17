@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">leroy.partners.debt.collection.res.config.settings.view.form</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='account']" position="inside">
+                <block title="Leroy &amp; Partners" name="leroy_partners">
+                    <setting id="leroy_api_endpoint_url" help="Base URL of the Leroy &amp; Partners API used for debt collection communication.">
+                        <field name="leroy_api_endpoint_url"/>
+                    </setting>
+                    <setting id="leroy_api_username" help="Username used to authenticate with the Leroy &amp; Partners API.">
+                        <field name="leroy_api_username"/>
+                    </setting>
+                    <setting id="leroy_api_password" help="Password used to authenticate with the Leroy &amp; Partners API.">
+                        <field name="leroy_api_password"/>
+                    </setting>
+                    <setting id="leroy_bank_account_number" help="Bank account number used for Leroy &amp; Partners transactions.">
+                        <field name="leroy_bank_account_number" readonly="True"/>
+                    </setting>
+                    <setting id="leroy_b2b_identifier" help="Unique identifier used by Leroy &amp; Partners to track B2B debtors.">
+                        <field name="leroy_b2b_identifier"/>
+                        <button name="test_connection_leroy_b2b_identifier" string="Test B2B Identifier" type="object" class="btn btn-primary"/>
+                    </setting>
+                    <setting id="leroy_b2c_identifier" help="Unique identifier used by Leroy &amp; Partners to track B2C debtors.">
+                        <field name="leroy_b2c_identifier"/>
+                        <button name="test_connection_leroy_b2c_identifier" string="Test B2C Identifier" type="object" class="btn btn-primary"/>
+                    </setting>
+                    <setting id="leroy_followup_line_id" help="The follow-up level that triggers the sending of debt collection data to Leroy &amp; Partners. By default, this is set to the 'Leroy &amp; Partners' follow-up level (which must have the field 'Is Leroy &amp; Partners' checked).">
+                        <field name="leroy_followup_line_id"/>
+                    </setting>
+                    <setting id="leroy_excluded_partner_ids" help="Partners to exclude from Leroy &amp; Partners debt collection processes.">
+                        <field name="leroy_excluded_partner_ids"/>
+                    </setting>
+                    <setting id="leroy_default_error_lang_id" help="Language into which error messages returned by Leroy &amp; Partners will be translated, by default. This is especially useful for error messages that can not be translated into the user's language (e.g. when a scheduled task is triggered).">
+                        <field name="leroy_default_error_lang_id"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>
